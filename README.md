@@ -17,7 +17,7 @@ This repository contains the complete implementation of six progressively optimi
 *Faran Imam, M. Suhail, Abdus Samad, and Syed Fahad Anwer*  
 *Proceedings of the 12th International and 52nd National Conference on Fluid Mechanics and Fluid Power (FMFP)*  
 *December 19-21, 2025, Nirma University, Gujarat, India*<br>
-**DOI**: [https://doi.org/your-doi-here](https://doi.org/your-doi-here)
+**DOI**: Yet To Be Published
 
 This project modernizes a legacy FORTRAN 77 finite-difference CFD solver into a sequence of optimized C++ (C++17) implementations. Six versions (v0–v5) progressively improve performance by redesigning memory layout, data access, and abstraction layers.
 
